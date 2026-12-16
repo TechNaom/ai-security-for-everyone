@@ -5,8 +5,8 @@ modeling, prompt injection and jailbreaking in depth, data/model
 integrity, securing RAG and agentic systems, red-teaming, and safe
 output handling — closing with a full security-architecture capstone.
 
-🔗 **Repo:** <https://github.com/TechNaom/ai-security-for-everyone>
-🔗 **Live UI:** <https://technaom.github.io/ai-security-for-everyone/>
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/link.svg" width="16" height="16" align="center" alt=""> **Repo:** <https://github.com/TechNaom/ai-security-for-everyone>
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/link.svg" width="16" height="16" align="center" alt=""> **Live UI:** <https://technaom.github.io/ai-security-for-everyone/>
 *(GitHub Pages not yet enabled — no root `index.html` yet)*
 
 This course follows the same philosophy as `ai-coding-agents-for-everyone`:
