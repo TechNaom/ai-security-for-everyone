@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Securing RAG Pipelines Against Injection — AI Security for Everyone</title>
 <meta name="description" content="Goes deep on the single most consequential indirect-injection channel Chapter 4 only previewed: how untrusted retrieved documents become an injection vector across a RAG pipeline's ingestion, retrieval, and generation stages. Six real defenses -- content sanitization, provenance/trust tagging, retrieval-result quarantining, structural separation, output-side validation, and least-privilege on triggered actions -- grounded in real cited research (OWASP LLM01:2025, LLM08:2025, Greshake et al., PoisonedRAG, the OWASP RAG Security Cheat Sheet). Starts Module 4.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/soft.css">
 </head>
 <body data-active-chapter="chapter-09">
 <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">Chapters</button>
@@ -910,6 +908,8 @@ def assemble_prompt_naive(system_prompt, question, retrieved_chunks):
   </div>
 </footer>
 
+<script src="../../assets/iso.js"></script>
+<script src="../../assets/flow.js"></script>
 <script src="../../assets/progress.js"></script>
 <script src="../../assets/chapters-data.js"></script>
 <script src="../../assets/sidebar.js"></script>
