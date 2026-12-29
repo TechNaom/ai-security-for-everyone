@@ -1,0 +1,122 @@
+{
+ "page": "chapters/chapter-02-mapping-the-attack-surface-of-a-real-llm-feature/lesson.html",
+ "after": {
+  "applying-method": [
+   {
+    "pick": {
+     "q": "Your house has a strong front door. The cellar window is open. Where does the thief go in?",
+     "options": [
+      "Through the door",
+      "Through the window"
+     ],
+     "right": 1,
+     "yes": "Yes. So write down all the ways in, not only the big one.",
+     "no": "Which way is easier?"
+    }
+   }
+  ],
+  "threat-model": [
+   {
+    "flow": {
+     "title": "Find all the ways in",
+     "stops": [
+      {
+       "art": "person",
+       "name": "What a user writes",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "What it reads",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "robot",
+       "name": "The travel helper",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "coin",
+       "name": "Booking and paying",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "What protects it?",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": null,
+       "card": "",
+       "say": "Two ways in: what a user writes, and what the AI reads on other pages.",
+       "lit": [
+        0,
+        1
+       ]
+      },
+      {
+       "at": 1,
+       "card": "A hotel review",
+       "say": "A review of a hotel. A stranger wrote it!"
+      },
+      {
+       "at": 2,
+       "card": "A hotel review",
+       "say": "It lands with the helper."
+      },
+      {
+       "at": 3,
+       "card": "A hotel review",
+       "say": "And the helper can book and pay. That is a dangerous way."
+      },
+      {
+       "at": 4,
+       "card": "Ask before paying",
+       "say": "So we put a lock just there: nothing is paid without your yes."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "waypoint": [
+   {
+    "pick": {
+     "q": "The travel helper can read reviews and book hotels. Which part would you look at first?",
+     "options": [
+      "Where strange text meets the money",
+      "The colour of the button"
+     ],
+     "right": 0,
+     "yes": "Yes. There a trick can cost something.",
+     "no": "What can a colour do?"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-01-threat-modeling-llm-systems-owasp-top-10/lesson.html",
+ "after": {
+  "ethical-framing": [
+   {
+    "pick": {
+     "q": "A locksmith learns how thieves open a door. Why?",
+     "options": [
+      "To steal",
+      "To build a better lock"
+     ],
+     "right": 1,
+     "yes": "Yes. That is exactly why you learn about attacks here. Test only what belongs to you, or what you are allowed to test.",
+     "no": "What is their job?"
+    }
+   }
+  ],
+  "threat-modeling": [
+   {
+    "flow": {
+     "title": "Four questions before you build",
+     "stops": [
+      {
+       "art": "house",
+       "name": "What do we have?",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "map",
+       "name": "Where can one get in?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "What could go wrong?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "What do we do?",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "Write it down",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A shop helper",
+       "say": "An AI that helps customers and can give money back."
+      },
+      {
+       "at": 1,
+       "card": "The chat, mails, files",
+       "say": "Where can a stranger get in? Through the chat, through mails, through files."
+      },
+      {
+       "at": 2,
+       "card": "Money for a lie",
+       "say": "What could go wrong? It gives money back to somebody who lies."
+      },
+      {
+       "at": 3,
+       "card": "A person says yes",
+       "say": "What do we do? From 50 on, a person has to say yes."
+      },
+      {
+       "at": 4,
+       "card": "Danger + answer",
+       "say": "Write both down. Tomorrow comes the next danger."
+      }
+     ]
+    }
+   }
+  ],
+  "owasp-top10": [
+   {
+    "pick": {
+     "q": "There is a list of the ten most common dangers. What do you do with it?",
+     "options": [
+      "Read it once",
+      "Go through it with every new plan"
+     ],
+     "right": 1,
+     "yes": "Yes. Like a pilot with a checklist.",
+     "no": "And with the next plan?"
+    }
+   }
+  ]
+ }
+}

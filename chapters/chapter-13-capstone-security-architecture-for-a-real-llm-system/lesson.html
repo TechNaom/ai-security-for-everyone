@@ -86,6 +86,9 @@
 
   <section id="pattern-break" class="subtopic">
     <h2>Why This Chapter Has No Incident</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "When is it cheapest to put in a lock?", "options": ["After the theft", "While building the house"], "right": 1, "yes": "Yes. That is why you plan here before anything happens.", "no": "And what was stolen?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Every one of Chapters 1 through 12 opened with something that had
       already gone wrong — GreenCart's fraudulent refund, Northline
@@ -125,6 +128,9 @@
 
   <section id="system" class="subtopic">
     <h2>The System: Aegis Copilot, in Enough Detail to Threat-Model</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The whole house with all its locks", "stops": [{"art": "person", "name": "A question", "col": 0, "lane": 0}, {"art": "star", "name": "Who are you?", "col": 1, "lane": 0}, {"art": "book", "name": "Only your papers", "col": 2, "lane": 0}, {"art": "robot", "name": "The AI", "col": 3, "lane": 0}, {"art": "lock", "name": "Before each action", "col": 3, "lane": 1}, {"art": "chip", "name": "Before each answer", "col": 2, "lane": 1}, {"art": "book", "name": "The diary", "col": 1, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6]], "steps": [{"at": 0, "card": "Pay invoice 81", "say": "Asha writes: pay invoice 81."}, {"at": 1, "card": "Asha, accounts", "say": "Who is that? Asha, from accounts."}, {"at": 2, "card": "Asha, accounts", "say": "The search shows only what Asha may see."}, {"at": 3, "card": "Pay 4,000", "say": "The AI prepares it."}, {"at": 4, "card": "Asha: yes", "say": "Before it pays, Asha has to say yes herself."}, {"at": 5, "card": "Paid", "say": "Before the answer goes out, one more look."}, {"at": 6, "card": "Asha, 81, 10:14", "say": "And the diary keeps it all."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       A real architecture review starts from a system description, not a
       vague product name. Here is Aegis Copilot's, at the level of
@@ -415,6 +421,9 @@ Consequences
 
   <section id="sandbox-tradeoff" class="subtopic">
     <h2>A Full Trade-Off Worked Example: When Sandboxing Is the Right Call</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Every tool in its own safe room costs time and money. For which one is it worth it?", "options": ["For all of them", "For the one that can start programs"], "right": 1, "yes": "Yes. The bigger the danger, the thicker the wall.", "no": "For a tool that only tells the time too?"}</script></div>
+<!-- /moving pictures -->
     <p>
       The task brief for this capstone specifically calls out one
       recurring architect-level judgment call: when a sandboxing
@@ -499,6 +508,9 @@ Consequences
 
   <section id="self-redteam" class="subtopic">
     <h2>Red-Teaming Your Own Architecture Before You Ship It</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your plan is ready. Who attacks it first?", "options": ["You and your team", "The thief"], "right": 0, "yes": "Yes. Then you find the hole before they do.", "no": "That would be too late."}</script></div>
+<!-- /moving pictures -->
     <p>
       The curriculum map's own L4 brief requires "a red-team report and
       full ADRs" — not ADRs alone. Chapter 11's five-phase methodology
@@ -715,6 +727,18 @@ Consequences
     <a href="interview-questions.html">Chapter 13 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2503.18813">Defeating Prompt Injections by Design</a> <span>Debenedetti and others, 2025</span><br>Safety by plan, not by hope.</li>
+    <li><a href="https://adr.github.io/">Architectural Decision Records</a> <span>ADR organisation on GitHub</span><br>How to write down a decision.</li>
+    <li><a href="https://genai.owasp.org/llm-top-10/">Top 10 risks for LLM applications</a> <span>OWASP</span><br>A list to compare your plan with.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

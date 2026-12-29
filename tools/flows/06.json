@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-06-data-poisoning/lesson.html",
+ "after": {
+  "what-is-it": [
+   {
+    "pick": {
+     "q": "Somebody secretly writes a wrong recipe into your cookbook. When do you notice it?",
+     "options": [
+      "At once",
+      "When somebody cooks it"
+     ],
+     "right": 1,
+     "yes": "Yes. With poisoned data it is the same: it sleeps.",
+     "no": "Do you read the whole book every day?"
+    }
+   }
+  ],
+  "defenses": [
+   {
+    "flow": {
+     "title": "Look at everything that comes in",
+     "stops": [
+      {
+       "art": "page",
+       "name": "New data",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Where from?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Anything strange?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "The AI learns",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "Test with a trap",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "10,000 texts",
+       "say": "Ten thousand new texts to learn from."
+      },
+      {
+       "at": 1,
+       "card": "10,000 texts",
+       "say": "Where do they come from? We don't know it for 300 of them. Out."
+      },
+      {
+       "at": 2,
+       "card": "9,700 texts",
+       "say": "Anything strange? The same odd word stands in forty texts!"
+      },
+      {
+       "at": 3,
+       "card": "9,660 texts",
+       "say": "Only now may the AI learn from them."
+      },
+      {
+       "at": 4,
+       "card": "9,660 texts",
+       "say": "And at the end we test: does it behave strangely with odd words?"
+      }
+     ]
+    }
+   }
+  ],
+  "categories": [
+   {
+    "pick": {
+     "q": "How many bad texts does it take among a million?",
+     "options": [
+      "At least half",
+      "Perhaps a few hundred"
+     ],
+     "right": 1,
+     "yes": "Yes, studies found that. So a small number is no comfort.",
+     "no": "It sounds logical. But studies found something else."
+    }
+   }
+  ]
+ }
+}

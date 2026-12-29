@@ -1,0 +1,126 @@
+{
+ "page": "chapters/chapter-07-model-extraction-and-theft/lesson.html",
+ "after": {
+  "what-is-it": [
+   {
+    "pick": {
+     "q": "Somebody eats in your restaurant every day and writes down every taste. After a year they cook the same. Did they break in?",
+     "options": [
+      "Yes",
+      "No, they only asked very often"
+     ],
+     "right": 1,
+     "yes": "Yes. That is how one can copy a model too: with many questions.",
+     "no": "They came through the front door."
+    }
+   }
+  ],
+  "defenses": [
+   {
+    "flow": {
+     "title": "Who asks a bit too much?",
+     "stops": [
+      {
+       "art": "person",
+       "name": "A normal user",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "A copy machine",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "chip",
+       "name": "Count and look",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "The answer",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "clock",
+       "name": "Slower, please",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": null,
+       "card": "",
+       "say": "One asks ten questions a day. The other one asks 50,000.",
+       "lit": [
+        0,
+        1
+       ]
+      },
+      {
+       "at": 1,
+       "card": "50,000 questions",
+       "say": "And always in the same pattern, just a little different."
+      },
+      {
+       "at": 2,
+       "card": "50,000 questions",
+       "say": "The counter sees it: how many, and how much alike?"
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The normal user does not notice anything.",
+       "lit": [
+        2,
+        3
+       ]
+      },
+      {
+       "at": 4,
+       "card": "100 per hour",
+       "say": "The other one is slowed down, and a person takes a look."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "techniques": [
+   {
+    "pick": {
+     "q": "Somebody asks 50,000 almost equal questions. What might they want?",
+     "options": [
+      "To learn a lot",
+      "To copy the model"
+     ],
+     "right": 1,
+     "yes": "Yes. The pattern tells you more than one single question.",
+     "no": "Almost equal ones?"
+    }
+   }
+  ]
+ }
+}

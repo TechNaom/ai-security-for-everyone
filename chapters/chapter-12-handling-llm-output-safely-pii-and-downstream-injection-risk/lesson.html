@@ -114,6 +114,9 @@
 
   <section id="boundary" class="subtopic">
     <h2>The Input/Output Inversion</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The answer comes from your own AI. Do you have to check it?", "options": ["No, it is ours", "Yes, like that of a stranger"], "right": 1, "yes": "Yes. A stranger's text can hide in it.", "no": "What did it read before?"}</script></div>
+<!-- /moving pictures -->
     <div class="what-is">
       <span class="label">Naming this explicitly, the way Chapter 7 named its own inversion</span>
       Chapter 7 (model extraction and theft) named an inversion relative
@@ -147,6 +150,9 @@
 
   <section id="pii" class="subtopic">
     <h2>PII and Sensitive-Data Leakage in Generated Output</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The AI wrote a phone number into the answer. Whose is it?", "options": ["Doesn't matter", "That matters a lot"], "right": 1, "yes": "Yes. If it belongs to somebody else, it must not go out.", "no": "Would you like it to be yours?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Priya's incident wasn't a data breach in the traditional
       sense — nobody exfiltrated a database. The model, given a context
@@ -244,6 +250,9 @@
 
   <section id="injection" class="subtopic">
     <h2>Downstream Injection Risk in Generated Content</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Before the answer goes out", "stops": [{"art": "robot", "name": "The AI's answer", "col": 0, "lane": 0}, {"art": "person", "name": "Private things?", "col": 1, "lane": 0}, {"art": "chip", "name": "Hidden code?", "col": 2, "lane": 0}, {"art": "page", "name": "Shown as text only", "col": 3, "lane": 0}, {"art": "yes", "name": "To the customer", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "Name + phone + link", "say": "The AI has written an answer."}, {"at": 1, "card": "Name + link", "say": "A phone number of another customer? It gets blacked out."}, {"at": 2, "card": "Name", "say": "A small program is hidden in the link? Out."}, {"at": 3, "card": "Name", "say": "And the page shows everything as text. Nothing gets started."}, {"at": 4, "card": "A clean answer", "say": "Only now does the customer see it."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       The second bad Tuesday is the more novel half of this chapter, and
       the one this chapter's title puts second for a reason: the payload
@@ -674,6 +683,17 @@ def render_suggested_reply(generated_text):
     <a href="interview-questions.html">Chapter 12 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html">Cross Site Scripting Prevention Cheat Sheet</a> <span>OWASP</span><br>How to show strange text safely.</li>
+    <li><a href="https://arxiv.org/abs/2012.07805">Extracting Training Data from Large Language Models</a> <span>Carlini and others, 2020</span><br>Why private things can come out.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

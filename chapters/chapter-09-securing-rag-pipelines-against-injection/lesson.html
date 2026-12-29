@@ -118,6 +118,9 @@
 
   <section id="what-is-it" class="subtopic">
     <h2>Why This Chapter Organizes by Pipeline Stage, Not Attack Family</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Anybody may put a book into your library. What can happen?", "options": ["More good books", "Somebody puts a wrong one in"], "right": 1, "yes": "Yes. And the AI believes every book.", "no": "Really everybody?"}</script></div>
+<!-- /moving pictures -->
     <div class="what-is">
       <span class="label">What is... a RAG pipeline, precisely?</span>
       Retrieval-augmented generation grounds an LLM's answers in content
@@ -174,6 +177,9 @@
 
   <section id="stages" class="subtopic">
     <h2>Three Stages Where RAG-Specific Risk Actually Enters</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A lock at each of the three doors", "stops": [{"art": "page", "name": "A new paper", "col": 0, "lane": 0}, {"art": "lock", "name": "Door 1: comes in", "col": 1, "lane": 0}, {"art": "book", "name": "The library", "col": 2, "lane": 0}, {"art": "lock", "name": "Door 2: is found", "col": 3, "lane": 0}, {"art": "robot", "name": "The AI", "col": 3, "lane": 1}, {"art": "lock", "name": "Door 3: goes out", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]], "steps": [{"at": 0, "card": "A paper with a trick", "say": "Somebody brings a paper. A hidden order stands in it."}, {"at": 1, "card": "A paper with a trick", "say": "Door 1. Who brought it? Is there something hidden?"}, {"at": 2, "card": "A paper with a trick", "say": "Suppose it gets through anyway."}, {"at": 3, "card": "A paper with a trick", "say": "Door 2. May this person see this paper? And we mark it: only to read!"}, {"at": 4, "card": "A paper with a trick", "say": "The AI reads it, as a paper and not as an order."}, {"at": 5, "card": "The answer", "say": "Door 3. Is there a strange link in the answer? Then take it out."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Vesper's incident touched all three. Walking through each stage
       precisely — mechanism, why it's dangerous, and how it's genuinely
@@ -425,6 +431,9 @@
 
   <section id="defenses" class="subtopic">
     <h2>Six Real Defenses, Organized by the Stage They Operate At</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Is one lock at the entrance of the library enough?", "options": ["Yes", "No, also when finding and answering"], "right": 1, "yes": "Yes. If one fails, there are still two.", "no": "And if a bad paper slips through?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Two defenses per stage, each stating plainly what it stops and what
       it doesn't — the discipline this course has held every attack
@@ -894,6 +903,17 @@ def assemble_prompt_naive(system_prompt, question, retrieved_chunks):
     <a href="interview-questions.html">Chapter 9 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2402.07867">PoisonedRAG: attacks on the library of a RAG</a> <span>Zou and others, 2024</span><br>A few bad papers in a big library.</li>
+    <li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">Authorization Cheat Sheet</a> <span>OWASP</span><br>Who may see what?</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-12-handling-llm-output-safely-pii-and-downstream-injection-risk/lesson.html",
+ "after": {
+  "boundary": [
+   {
+    "pick": {
+     "q": "The answer comes from your own AI. Do you have to check it?",
+     "options": [
+      "No, it is ours",
+      "Yes, like that of a stranger"
+     ],
+     "right": 1,
+     "yes": "Yes. A stranger's text can hide in it.",
+     "no": "What did it read before?"
+    }
+   }
+  ],
+  "injection": [
+   {
+    "flow": {
+     "title": "Before the answer goes out",
+     "stops": [
+      {
+       "art": "robot",
+       "name": "The AI's answer",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "Private things?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Hidden code?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "Shown as text only",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "To the customer",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Name + phone + link",
+       "say": "The AI has written an answer."
+      },
+      {
+       "at": 1,
+       "card": "Name + link",
+       "say": "A phone number of another customer? It gets blacked out."
+      },
+      {
+       "at": 2,
+       "card": "Name",
+       "say": "A small program is hidden in the link? Out."
+      },
+      {
+       "at": 3,
+       "card": "Name",
+       "say": "And the page shows everything as text. Nothing gets started."
+      },
+      {
+       "at": 4,
+       "card": "A clean answer",
+       "say": "Only now does the customer see it."
+      }
+     ]
+    }
+   }
+  ],
+  "pii": [
+   {
+    "pick": {
+     "q": "The AI wrote a phone number into the answer. Whose is it?",
+     "options": [
+      "Doesn't matter",
+      "That matters a lot"
+     ],
+     "right": 1,
+     "yes": "Yes. If it belongs to somebody else, it must not go out.",
+     "no": "Would you like it to be yours?"
+    }
+   }
+  ]
+ }
+}

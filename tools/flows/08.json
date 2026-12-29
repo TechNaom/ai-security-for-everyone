@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-08-supply-chain-risk-weights-dependencies-and-provenance/lesson.html",
+ "after": {
+  "what-is-it": [
+   {
+    "pick": {
+     "q": "You bake with flour from the shop. Do you know who packed it?",
+     "options": [
+      "Yes",
+      "No, I trust the shop"
+     ],
+     "right": 1,
+     "yes": "Yes. Your AI also has many such ingredients from strangers.",
+     "no": "Do you know the name?"
+    }
+   }
+  ],
+  "defenses": [
+   {
+    "flow": {
+     "title": "Before a strange model comes into the house",
+     "stops": [
+      {
+       "art": "cloud",
+       "name": "From the internet",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "Who made it?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "The right number?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "Safe form only",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "house",
+       "name": "Into our house",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A model",
+       "say": "You find a model on the internet."
+      },
+      {
+       "at": 1,
+       "card": "A model",
+       "say": "Who made it? Look closely: one letter in the name is different!"
+      },
+      {
+       "at": 2,
+       "card": "The real model",
+       "say": "Take the real one. Does its number fit, exactly?"
+      },
+      {
+       "at": 3,
+       "card": "The real model",
+       "say": "Is it in a form that can't start a program? Good."
+      },
+      {
+       "at": 4,
+       "card": "Model, no. a91f",
+       "say": "Now it may come in. And we keep the number."
+      }
+     ]
+    }
+   }
+  ],
+  "categories": [
+   {
+    "pick": {
+     "q": "Two models: \"good-model\" and \"g00d-model\". What do you notice?",
+     "options": [
+      "Nothing",
+      "The second name imitates the first"
+     ],
+     "right": 1,
+     "yes": "Yes. Read names letter by letter.",
+     "no": "Look at the two o's!"
+    }
+   }
+  ]
+ }
+}

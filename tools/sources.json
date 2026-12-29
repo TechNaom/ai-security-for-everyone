@@ -1,0 +1,310 @@
+{
+ "links": {
+  "modelcards": [
+   "https://arxiv.org/abs/1810.03993",
+   "Model Cards for Model Reporting",
+   "Model Cards for Model Reporting",
+   "Mitchell and others, 2018"
+  ],
+  "nist": [
+   "https://www.nist.gov/itl/ai-risk-management-framework",
+   "AI Risk Management Framework",
+   "AI Risk Management Framework",
+   "NIST, the US standards institute"
+  ],
+  "owasp": [
+   "https://genai.owasp.org/llm-top-10/",
+   "LLM",
+   "Top 10 risks for LLM applications",
+   "OWASP"
+  ],
+  "authz": [
+   "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+   "Authorization",
+   "Authorization Cheat Sheet",
+   "OWASP"
+  ],
+  "injection": [
+   "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+   "Prompt Injection Prevention",
+   "LLM Prompt Injection Prevention Cheat Sheet",
+   "OWASP"
+  ],
+  "redteam": [
+   "https://arxiv.org/abs/2202.03286",
+   "Red Teaming Language Models with Language Models",
+   "Red Teaming Language Models with Language Models",
+   "Perez and others, 2022"
+  ],
+  "agentdojo": [
+   "https://arxiv.org/abs/2406.13352",
+   "AgentDojo",
+   "AgentDojo: testing attacks on agents and defences",
+   "Debenedetti and others, 2024"
+  ],
+  "adr": [
+   "https://adr.github.io/",
+   "Architectural Decision Records",
+   "Architectural Decision Records",
+   "ADR organisation on GitHub"
+  ],
+  "hierarchy": [
+   "https://arxiv.org/abs/2404.13208",
+   "Instruction Hierarchy",
+   "The Instruction Hierarchy",
+   "Wallace and others, 2024"
+  ],
+  "greshake": [
+   "https://arxiv.org/abs/2302.12173",
+   "Indirect Prompt Injection",
+   "Not what you've signed up for: Indirect Prompt Injection",
+   "Greshake and others, 2023"
+  ],
+  "tmowasp": [
+   "https://owasp.org/www-community/Threat_Modeling",
+   "Threat Modeling",
+   "Threat Modeling",
+   "OWASP"
+  ],
+  "tmcheat": [
+   "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+   "Threat Modeling",
+   "Threat Modeling Cheat Sheet",
+   "OWASP"
+  ],
+  "ignore": [
+   "https://arxiv.org/abs/2211.09527",
+   "Ignore Previous Prompt",
+   "Ignore Previous Prompt: Attack Techniques For Language Models",
+   "Perez and Ribeiro, 2022"
+  ],
+  "jailbroken": [
+   "https://arxiv.org/abs/2307.02483",
+   "Jailbroken",
+   "Jailbroken: How Does LLM Safety Training Fail?",
+   "Wei and others, 2023"
+  ],
+  "adaptive": [
+   "https://arxiv.org/abs/2510.09023",
+   "Attacker Moves Second",
+   "The Attacker Moves Second",
+   "Nasr and others, 2025"
+  ],
+  "harmbench": [
+   "https://arxiv.org/abs/2402.04249",
+   "HarmBench",
+   "HarmBench: a common test for attacks and defences",
+   "Mazeika and others, 2024"
+  ],
+  "smallpoison": [
+   "https://arxiv.org/abs/2510.07192",
+   "Poisoning Attacks on LLMs",
+   "Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples",
+   "Souly and others, 2025"
+  ],
+  "webpoison": [
+   "https://arxiv.org/abs/2302.10149",
+   "Poisoning Web-Scale",
+   "Poisoning Web-Scale Training Datasets is Practical",
+   "Carlini and others, 2023"
+  ],
+  "steal": [
+   "https://arxiv.org/abs/2403.06634",
+   "Stealing Part of a Production",
+   "Stealing Part of a Production Language Model",
+   "Carlini and others, 2024"
+  ],
+  "extract": [
+   "https://arxiv.org/abs/2012.07805",
+   "Extracting Training Data",
+   "Extracting Training Data from Large Language Models",
+   "Carlini and others, 2020"
+  ],
+  "slsa": [
+   "https://slsa.dev/spec/v1.0/levels",
+   "levels",
+   "SLSA security levels",
+   "SLSA"
+  ],
+  "safetensors": [
+   "https://huggingface.co/docs/safetensors/index",
+   "Safetensors",
+   "Safetensors, a safe form for models",
+   "Hugging Face"
+  ],
+  "poisonedrag": [
+   "https://arxiv.org/abs/2402.07867",
+   "PoisonedRAG",
+   "PoisonedRAG: attacks on the library of a RAG",
+   "Zou and others, 2024"
+  ],
+  "camelsec": [
+   "https://arxiv.org/abs/2503.18813",
+   "Defeating Prompt Injections by Design",
+   "Defeating Prompt Injections by Design",
+   "Debenedetti and others, 2025"
+  ],
+  "xss": [
+   "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+   "Cross Site Scripting Prevention",
+   "Cross Site Scripting Prevention Cheat Sheet",
+   "OWASP"
+  ]
+ },
+ "lessons": {
+  "01": [
+   [
+    "owasp",
+    "The ten great dangers, with advice."
+   ],
+   [
+    "tmowasp",
+    "The four questions, from the people who made them known."
+   ],
+   [
+    "nist",
+    "How organisations look at the risks of AI."
+   ]
+  ],
+  "02": [
+   [
+    "tmcheat",
+    "How to do it, step by step."
+   ],
+   [
+    "greshake",
+    "Why everything that is read is a way in."
+   ]
+  ],
+  "03": [
+   [
+    "ignore",
+    "One of the first studies about it."
+   ],
+   [
+    "injection",
+    "The advice for protection."
+   ],
+   [
+    "hierarchy",
+    "Teaching a model whose word counts more."
+   ]
+  ],
+  "04": [
+   [
+    "greshake",
+    "The paper that gave this attack its name."
+   ],
+   [
+    "jailbroken",
+    "Why training for safety can fail."
+   ]
+  ],
+  "05": [
+   [
+    "adaptive",
+    "Many defences fall when somebody really tries."
+   ],
+   [
+    "harmbench",
+    "A common test for everybody."
+   ],
+   [
+    "agentdojo",
+    "A place to test agents."
+   ]
+  ],
+  "06": [
+   [
+    "smallpoison",
+    "A few hundred bad texts can be enough."
+   ],
+   [
+    "webpoison",
+    "How bad texts get into big collections."
+   ]
+  ],
+  "07": [
+   [
+    "steal",
+    "What questions alone can bring out."
+   ],
+   [
+    "extract",
+    "When a model gives away what it learned."
+   ]
+  ],
+  "08": [
+   [
+    "slsa",
+    "Steps to a chain you can trust."
+   ],
+   [
+    "safetensors",
+    "A form that can't start a program."
+   ],
+   [
+    "modelcards",
+    "The paper that comes with a model."
+   ]
+  ],
+  "09": [
+   [
+    "poisonedrag",
+    "A few bad papers in a big library."
+   ],
+   [
+    "authz",
+    "Who may see what?"
+   ]
+  ],
+  "10": [
+   [
+    "camelsec",
+    "Protection built into the plan of the system."
+   ],
+   [
+    "agentdojo",
+    "Attacks through tools, tested."
+   ]
+  ],
+  "11": [
+   [
+    "redteam",
+    "What a big red team learned."
+   ],
+   [
+    "harmbench",
+    "A collection of attacks for your test."
+   ],
+   [
+    "nist",
+    "The frame around it."
+   ]
+  ],
+  "12": [
+   [
+    "xss",
+    "How to show strange text safely."
+   ],
+   [
+    "extract",
+    "Why private things can come out."
+   ]
+  ],
+  "13": [
+   [
+    "camelsec",
+    "Safety by plan, not by hope."
+   ],
+   [
+    "adr",
+    "How to write down a decision."
+   ],
+   [
+    "owasp",
+    "A list to compare your plan with."
+   ]
+  ]
+ }
+}

@@ -102,6 +102,9 @@
 
   <section id="what-is-it" class="subtopic">
     <h2>What Data Poisoning Actually Is — And Isn't</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Somebody secretly writes a wrong recipe into your cookbook. When do you notice it?", "options": ["At once", "When somebody cooks it"], "right": 1, "yes": "Yes. With poisoned data it is the same: it sleeps.", "no": "Do you read the whole book every day?"}</script></div>
+<!-- /moving pictures -->
     <div class="what-is">
       <span class="label">What is... data poisoning?</span>
       An attacker influences the data a model is trained, fine-tuned, or
@@ -173,6 +176,9 @@
 
   <section id="categories" class="subtopic">
     <h2>Three Real Categories of Data Poisoning</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "How many bad texts does it take among a million?", "options": ["At least half", "Perhaps a few hundred"], "right": 1, "yes": "Yes, studies found that. So a small number is no comfort.", "no": "It sounds logical. But studies found something else."}</script></div>
+<!-- /moving pictures -->
     <p>
       Not every poisoning attack looks like Meridian's backdoor. The field
       recognizes three genuinely different shapes, each with a different
@@ -386,6 +392,9 @@
 
   <section id="defenses" class="subtopic">
     <h2>Four Real Defenses</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Look at everything that comes in", "stops": [{"art": "page", "name": "New data", "col": 0, "lane": 0}, {"art": "question", "name": "Where from?", "col": 1, "lane": 0}, {"art": "chip", "name": "Anything strange?", "col": 2, "lane": 0}, {"art": "robot", "name": "The AI learns", "col": 3, "lane": 0}, {"art": "star", "name": "Test with a trap", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "10,000 texts", "say": "Ten thousand new texts to learn from."}, {"at": 1, "card": "10,000 texts", "say": "Where do they come from? We don't know it for 300 of them. Out."}, {"at": 2, "card": "9,700 texts", "say": "Anything strange? The same odd word stands in forty texts!"}, {"at": 3, "card": "9,660 texts", "say": "Only now may the AI learn from them."}, {"at": 4, "card": "9,660 texts", "say": "And at the end we test: does it behave strangely with odd words?"}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       Each defense below states plainly what it actually stops and what it
       doesn't — the same discipline Chapters 3&ndash;5 held prompt-injection
@@ -746,6 +755,17 @@
     <a href="interview-questions.html">Chapter 6 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2510.07192">Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples</a> <span>Souly and others, 2025</span><br>A few hundred bad texts can be enough.</li>
+    <li><a href="https://arxiv.org/abs/2302.10149">Poisoning Web-Scale Training Datasets is Practical</a> <span>Carlini and others, 2023</span><br>How bad texts get into big collections.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

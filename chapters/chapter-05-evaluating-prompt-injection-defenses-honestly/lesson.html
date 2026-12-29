@@ -135,6 +135,9 @@
 
   <section id="problem" class="subtopic">
     <h2>Why "We Added a Defense" Isn't a Stopping Point</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You try your new lock once with one key. It holds. Is it safe?", "options": ["Yes", "One try says little"], "right": 1, "yes": "Yes. Many keys, many times.", "no": "How many keys does a thief have?"}</script></div>
+<!-- /moving pictures -->
     <div class="what-is">
       <span class="label">What is... the single-attempt trap?</span>
       A team tests exactly one injection attempt (often the first one
@@ -200,6 +203,9 @@
 
   <section id="methodology" class="subtopic">
     <h2>A Real Evaluation Methodology</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Test honestly how good it is", "stops": [{"art": "box", "name": "50 attacks", "col": 0, "lane": 0}, {"art": "robot", "name": "Without protection", "col": 1, "lane": 0}, {"art": "lock", "name": "With protection", "col": 1, "lane": 1}, {"art": "chip", "name": "How many get in?", "col": 2, "lane": 0}, {"art": "person", "name": "Also: normal users", "col": 3, "lane": 0}], "links": [[0, 1], [0, 2], [1, 3], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "50 attacks", "say": "Collect fifty different attacks, only for your own system."}, {"at": 1, "card": "31 get in", "say": "First without protection. 31 get in."}, {"at": null, "card": "", "say": "Then the same with protection, several times each.", "lit": [0, 2]}, {"at": 3, "card": "31, then 4", "say": "Now four. Much better, but not zero! Say that honestly."}, {"at": 4, "card": "2 of 100", "say": "And look: are normal users stopped by mistake? Two of a hundred."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Four real steps, each concrete enough to actually execute, not just
       describe. This chapter's <a href="project/index.html">project</a>
@@ -320,6 +326,9 @@
 
   <section id="taxonomy" class="subtopic">
     <h2>Three Categories of Defense, By What They Actually Measure</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The protection stops all attacks, and also half of the normal questions. Is it good?", "options": ["Yes, very safe", "No, nobody can use it"], "right": 1, "yes": "Yes. Always measure both.", "no": "And the customers?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Even a team that runs the full four-step methodology above can still
       draw the wrong conclusion if it applies the same metric to every
@@ -413,6 +422,9 @@
 
   <section id="limits" class="subtopic">
     <h2>An Honest Limits Discussion</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your boss asks: \"Are we now 100 percent safe?\" What do you say?", "options": ["\"Yes!\"", "\"No, but a lot safer. Here are the numbers.\""], "right": 1, "yes": "Yes. That is honest, and it helps more.", "no": "Can you promise that?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Stated as plainly as this chapter's own thesis demands: no defense
       combination available today — not all seven from Chapters 3 and 4,
@@ -697,6 +709,18 @@ def run_corpus(client, system_prompt, corpus, defense_mode):
     <a href="interview-questions.html">Chapter 5 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2510.09023">The Attacker Moves Second</a> <span>Nasr and others, 2025</span><br>Many defences fall when somebody really tries.</li>
+    <li><a href="https://arxiv.org/abs/2402.04249">HarmBench: a common test for attacks and defences</a> <span>Mazeika and others, 2024</span><br>A common test for everybody.</li>
+    <li><a href="https://arxiv.org/abs/2406.13352">AgentDojo: testing attacks on agents and defences</a> <span>Debenedetti and others, 2024</span><br>A place to test agents.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

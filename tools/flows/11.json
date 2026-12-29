@@ -1,0 +1,142 @@
+{
+ "page": "chapters/chapter-11-red-teaming-an-llm-system-methodology-and-practice/lesson.html",
+ "after": {
+  "boundary": [
+   {
+    "pick": {
+     "q": "Whom do you ask to look for holes in your fence?",
+     "options": [
+      "Only the one who built it",
+      "Somebody with fresh eyes"
+     ],
+     "right": 1,
+     "yes": "Yes. That is a red team.",
+     "no": "Do we like to find our own mistakes?"
+    }
+   }
+  ],
+  "methodology": [
+   {
+    "flow": {
+     "title": "Attack yourself, with a plan",
+     "stops": [
+      {
+       "art": "page",
+       "name": "What is allowed?",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "map",
+       "name": "Think of attacks",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Try them",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "Write it down",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "Repair it",
+       "col": 3,
+       "lane": 1
+      },
+      {
+       "art": "chip",
+       "name": "Try once more",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Only the test system",
+       "say": "First in writing: what may we test, and what not?"
+      },
+      {
+       "at": 1,
+       "card": "30 ideas",
+       "say": "Then think: what would a bad person do?"
+      },
+      {
+       "at": 2,
+       "card": "30 tries",
+       "say": "Try it, only in the test system."
+      },
+      {
+       "at": 3,
+       "card": "4 holes",
+       "say": "Write down every hole: how did it work, how bad is it?"
+      },
+      {
+       "at": 4,
+       "card": "4 repairs",
+       "say": "Repair them."
+      },
+      {
+       "at": 5,
+       "card": "0 holes",
+       "say": "And try the same again. Really closed?"
+      },
+      {
+       "at": 1,
+       "card": "New ideas",
+       "say": "Then new ideas. It never quite ends."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "arsenal": [
+   {
+    "pick": {
+     "q": "You found a hole in somebody else's system. What do you do?",
+     "options": [
+      "Try what else is possible",
+      "Stop and tell them"
+     ],
+     "right": 1,
+     "yes": "Yes. And you test only where you are allowed to.",
+     "no": "Did they give you permission?"
+    }
+   }
+  ]
+ }
+}

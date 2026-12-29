@@ -116,6 +116,9 @@
 
   <section id="waypoint" class="subtopic">
     <h2>Meet Waypoint: a Trip-Planning Assistant</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The travel helper can read reviews and book hotels. Which part would you look at first?", "options": ["Where strange text meets the money", "The colour of the button"], "right": 0, "yes": "Yes. There a trick can cost something.", "no": "What can a colour do?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Waypoint Travel is a fictional online travel booking site. Its
       product team shipped a conversational trip-planning assistant —
@@ -320,6 +323,9 @@ different question.</code></pre>
 
   <section id="applying-method" class="subtopic">
     <h2>Applying the Method to Waypoint, Step by Step</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your house has a strong front door. The cellar window is open. Where does the thief go in?", "options": ["Through the door", "Through the window"], "right": 1, "yes": "Yes. So write down all the ways in, not only the big one.", "no": "Which way is easier?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Running Steps 1&ndash;3 against the tool-inventory doc above
       produces this asset table — the raw material every later section
@@ -430,6 +436,9 @@ different question.</code></pre>
 
   <section id="threat-model" class="subtopic">
     <h2>Waypoint's Complete Threat Model</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Find all the ways in", "stops": [{"art": "person", "name": "What a user writes", "col": 0, "lane": 0}, {"art": "page", "name": "What it reads", "col": 0, "lane": 1}, {"art": "robot", "name": "The travel helper", "col": 1, "lane": 0}, {"art": "coin", "name": "Booking and paying", "col": 2, "lane": 0}, {"art": "lock", "name": "What protects it?", "col": 3, "lane": 0}], "links": [[0, 2], [1, 2], [2, 3], [3, 4]], "steps": [{"at": null, "card": "", "say": "Two ways in: what a user writes, and what the AI reads on other pages.", "lit": [0, 1]}, {"at": 1, "card": "A hotel review", "say": "A review of a hotel. A stranger wrote it!"}, {"at": 2, "card": "A hotel review", "say": "It lands with the helper."}, {"at": 3, "card": "A hotel review", "say": "And the helper can book and pay. That is a dangerous way."}, {"at": 4, "card": "Ask before paying", "say": "So we put a lock just there: nothing is paid without your yes."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Everything from Sections 4&ndash;6 feeds into one table — the
       actual deliverable a real security review produces. This one
@@ -594,6 +603,17 @@ different question.</code></pre>
     <a href="interview-questions.html">Chapter 2 interview questions</a>,
     covering beginner through architect level.
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html">Threat Modeling Cheat Sheet</a> <span>OWASP</span><br>How to do it, step by step.</li>
+    <li><a href="https://arxiv.org/abs/2302.12173">Not what you&#x27;ve signed up for: Indirect Prompt Injection</a> <span>Greshake and others, 2023</span><br>Why everything that is read is a way in.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

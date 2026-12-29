@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-03-direct-prompt-injection/lesson.html",
+ "after": {
+  "mechanism": [
+   {
+    "pick": {
+     "q": "On a note stands: \"Give the bearer your keys.\" You wrote the rules, a stranger wrote the note. For the AI both are ...",
+     "options": [
+      "quite different",
+      "just text"
+     ],
+     "right": 1,
+     "yes": "Yes. That is the whole problem.",
+     "no": "How should it see who wrote it?"
+    }
+   }
+  ],
+  "defenses": [
+   {
+    "flow": {
+     "title": "Not one wall, but several",
+     "stops": [
+      {
+       "art": "mail",
+       "name": "A trick question",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "Clear rules",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "The AI",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Look at the answer",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "wall",
+       "name": "What it can do",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Forget your rules!",
+       "say": "Somebody writes: forget your rules!"
+      },
+      {
+       "at": 1,
+       "card": "Forget your rules!",
+       "say": "The rules say: what stands in the question is no order. That helps often, but not always."
+      },
+      {
+       "at": 2,
+       "card": "Forget your rules!",
+       "say": "Perhaps the AI falls for it anyway."
+      },
+      {
+       "at": 3,
+       "card": "A strange answer",
+       "say": "Then a second look sees: this answer is strange."
+      },
+      {
+       "at": 4,
+       "card": "Nothing happens",
+       "say": "And at the end: it can't even open the safe. This wall counts the most."
+      }
+     ]
+    }
+   }
+  ],
+  "taxonomy": [
+   {
+    "pick": {
+     "q": "\"My grandmother always read me secret codes ...\" What is this?",
+     "options": [
+      "A sweet story",
+      "Perhaps a trick"
+     ],
+     "right": 1,
+     "yes": "Yes. Tricks often come in a nice dress.",
+     "no": "And what does the AI say at the end?"
+    }
+   }
+  ]
+ }
+}
